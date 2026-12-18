@@ -2,57 +2,57 @@ Rennname	Donnergurke	Blitzkaefer	Turboschnecke	Warphamster	Nebelwurst	Krümelrak
 Typ	WARM	WARM	WARM	WARM	WARM	WARM	WARM	WARM	COLD	COLD	COLD	COLD	COLD	COLD	COLD	COLD	WARM
 Farbe	#ff0	#0ff	#f0f	#4f4	#f80	#f44	#8ff	#c4f	#ff8	#f4a	#0f8	#fa0	#f88	#4ff	#4ff	#f60	#a0f
 Aktiv	0	1	1	0	0	1	1	1	0	0	1	1	1	0	0	1	1
-Rang	Wird geladen...	Wird geladen...	Wird geladen...	Wird geladen...	Wird geladen...	Wird geladen...	Wird geladen...	Wird geladen...	Wird geladen...	Wird geladen...	Wird geladen...	Wird geladen...	Wird geladen...	Wird geladen...	Wird geladen...	Wird geladen...	Wird geladen...
-KW01																	
-KW02																	
-KW03																	
-KW04																	
-KW05																	
-KW06																	
-KW07																	
-KW08																	
-KW09																	
-KW10																	
-KW11																	
-KW12																	
-KW13																	
-KW14																	
-KW15																	
-KW16																	
-KW17																	
-KW18																	
-KW19																	
-KW20																	
-KW21																	
-KW22																	
-KW23																	
-KW24																	
-KW25																	
-KW26																	
+Rang	4	2	1	12	12	12	2	5	12	12	5	#VALUE!	9	7	8	10	11
+KW01														0,59	0,20	0,26	
+KW02														0,32	0,35	0,17	0,19
+KW03													0,21	0,24	0,30	0,20	0,13
+KW04													0,37	0,18	0,30	0,27	0,13
+KW05													0,35	0,37	0,20	0,13	0,28
+KW06	3,0												0,27	0,29		0,25	0,23
+KW07													0,40	0,24	0,50	0,27	0,19
+KW08													0,27	0,43	0,25	0,30	0,23
+KW09													0,33	0,41	0,40	0,13	0,18
+KW10	1,0	4,0											0,30	0,26	0,50	0,45	0,13
+KW11	2,0	1,0											0,33	0,24	0,40	0,14	0,15
+KW12													0,20	0,29	0,30	0,13	0,18
+KW13	1,0	1,0											0,40	0,94		0,33	
+KW14													0,25		0,25	0,25	
+KW15													0,58	0,35	0,47	0,50	
+KW16													0,40	0,38	0,31	0,60	
+KW17													0,47	0,62	0,45	0,33	
+KW18			12,0										0,29	0,59	0,73	0,42	
+KW19													0,33	0,47	0,50	0,30	
+KW20		3,0													0,27	0,21	
+KW21	1,0													0,44	0,40		
+KW22	1,0													0,63			
+KW23														0,35			
+KW24		2,0	1,0											0,56			
+KW25														0,32			
+KW26														0,29			
 KW27																	
-KW28																	
-KW29																	
-KW30																	
-KW31																	
+KW28														0,47			
+KW29														0,29			
+KW30														0,50			
+KW31														0,37			
 KW32																	
-KW33																	
-KW34																	
-KW35																	
-KW36																	
-KW37																	
-KW38																	
-KW39																	
-KW40																	
-KW41																	
-KW42																	
-KW43																	
-KW44																	
-KW45																	
-KW46																	
-KW47																	
-KW48																	
-KW49																	
-KW50																	
-KW51																	
+KW33		1,0					1,0							0,38			
+KW34														0,29			
+KW35														0,32			
+KW36														0,38			
+KW37														0,88			
+KW38							1,0							0,32			
+KW39							2,0							0,47			
+KW40														0,35			
+KW41							1,0							0,38			
+KW42	1,0							2,0						0,59			
+KW43							4,0							0,47			
+KW44		1,0	3,0				1,0							0,47			
+KW45			2,0				2,0							0,47			
+KW46							1,0				2,00			0,47			
+KW47	1,0													0,15			
+KW48														0,00			
+KW49													0,00	0,00			
+KW50													0,00	0,00			
+KW51													0,00				
 KW52																	
 KW53																	
